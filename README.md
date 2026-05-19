@@ -1,51 +1,18 @@
-# First Level Heading
+# C++ 知识点闪卡 (CPP_Flashcards)
 
-Paragraph.
+一款专为 C++ 与 Qt 学习者设计的“极客风”沉浸式记忆辅助工具。项目严格遵循**抽取式架构 (MVC模式)**，实现前端 UI 展现（QML）与底层数据逻辑（C++）的完全解耦。
 
-## Second Level Heading
+## 一、 项目定位与需求
+* **核心痛点：** 编程概念（如多态、宏、指针）过于抽象，传统复习方式枯燥.
+* **开发目标：** 帮助开发者高效巩固底层知识。
 
-Paragraph.
+## 二、 核心功能规格
 
-- bullet
-+ other bullet
-* another bullet
-    * child bullet
+### 1. View
+* **IDE 沉浸式风格：** 全局采用深色主题（Dark Mode），模拟现代化代码编辑器（如 VS Code）的暗黑视觉体验。
 
-1. ordered
-2. next ordered
 
-### Third Level Heading
+### 2. 现代交互控制 (Controller)
+* **3D 卡片翻转：** 点击卡片任意位置，触发立体的 3D 翻转动画（通过 `Flipable` 与 `Rotation` 实现），正面显示字符，反面显示底层原理。
 
-Some *italic* and **bold** text and `inline code`.
 
-An empty line starts a new paragraph.
-
-Use two spaces at the end  
-to force a line break.
-
-A horizontal ruler follows:
-
----
-
-Add links inline like [this link to the Qt homepage](https://www.qt.io),
-or with a reference like [this other link to the Qt homepage][1].
-
-    Add code blocks with
-    four spaces at the front.
-
-> A blockquote
-> starts with >
->
-> and has the same paragraph rules as normal text.
-
-First Level Heading in Alternate Style
-======================================
-
-Paragraph.
-
-Second Level Heading in Alternate Style
----------------------------------------
-
-Paragraph.
-
-[1]: https://www.qt.io
