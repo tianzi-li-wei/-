@@ -14,10 +14,13 @@ qt_add_executable(appCPP_Flashcards  WIN32)
 qt_add_qml_module(appCPP_Flashcards
     URI CPP_Flashcards
     VERSION 1.0
-    SOURCES     src/main.cpp
+    SOURCES
+                src/main.cpp
+                src/flashcard.h
     QML_FILES
                 qml/Main.qml
-                RESOURCES README.md
+
+
 )
 target_compile_features(appCPP_Flashcards PRIVATE cxx_std_23)
 target_link_libraries(appCPP_Flashcards
