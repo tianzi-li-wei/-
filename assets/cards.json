@@ -1,0 +1,77 @@
+[
+    {
+        "keyword": "int",
+        "category": "基础数据类型",
+        "description": "整型变量关键字。用于声明存储整数（如 1, 100, -5）的数据类型，通常占用 4 个字节。"
+    },
+    {
+        "keyword": "double",
+        "category": "基础数据类型",
+        "description": "双精度浮点型。用于存储带有小数点的数字（如 3.14159），比普通 float 精度更高、范围更大。"
+    },
+    {
+        "keyword": "char",
+        "category": "基础数据类型",
+        "description": "字符型关键字。用于存储单个字符（如 'A', 'b'），在内存中通常严格占用 1 个字节。"
+    },
+    {
+        "keyword": "bool",
+        "category": "基础数据类型",
+        "description": "布尔型关键字。专门用来表示逻辑上的真假，它的值只能是 true（真）或者 false（假）。"
+    },
+    {
+        "keyword": "void",
+        "category": "基础数据类型",
+        "description": "无类型关键字。通常用在函数最前面，表示这个函数执行完之后，不需要返回任何结果给调用者。"
+    },
+    {
+        "keyword": "if",
+        "category": "控制流语句",
+        "description": "条件判断关键字。程序的“分岔路口”，如果括号里的条件判断为真，才会执行大括号里的代码块。"
+    },
+    {
+        "keyword": "for",
+        "category": "控制流语句",
+        "description": "循环控制关键字。常用于在已知具体循环次数的情况下，让程序重复执行某一段核心逻辑代码。"
+    },
+    {
+        "keyword": "return",
+        "category": "控制流语句",
+        "description": "函数返回关键字。用来立刻结束当前函数的执行，并把计算结果（如果有的话）交还给外部的调用者。"
+    },
+    {
+        "keyword": "class",
+        "category": "面向对象",
+        "description": "类声明关键字。面向对象编程的基石，用来定义一个包含数据属性和行为方法的“图纸”或“模版”。"
+    },
+    {
+        "keyword": "public",
+        "category": "访问修饰符",
+        "description": "公有权限。放在类里面，表示这部分数据或函数是对外绝对公开的，外部的任何代码都可以直接访问和调用。"
+    },
+    {
+        "keyword": "private",
+        "category": "访问修饰符",
+        "description": "私有权限。类的“保险箱”，被标记为私有的数据或函数只能在类的内部使用，外部代码绝对无法直接触碰。"
+    },
+    {
+        "keyword": "virtual",
+        "category": "面向对象",
+        "description": "虚函数关键字。允许在子类中重新定义父类的同名函数，它是实现 C++ 动态绑定和多态机制的核心前提。"
+    },
+    {
+        "keyword": "override",
+        "category": "面向对象",
+        "description": "重写指示符。明确告诉编译器这个函数是在重写父类的虚函数。如果名字或参数写错了，编译器会立刻报错保护你。"
+    },
+    {
+        "keyword": "new",
+        "category": "内存管理",
+        "description": "动态内存分配。在程序运行期间，手动向系统申请一块位于堆区（Heap）的内存空间，并返回指向它的指针。"
+    },
+    {
+        "keyword": "delete",
+        "category": "内存管理",
+        "description": "内存释放关键字。用完 new 申请的内存后，必须用它手动归还给操作系统，否则会导致严重的内存泄漏。"
+    }
+]
